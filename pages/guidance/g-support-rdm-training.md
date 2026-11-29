@@ -12,7 +12,7 @@ page_id: g-support-rdm-training
 
 # Tab 1: At a glance
 description: How to plan, deliver, evaluate and sustain accessible RDM training for researchers and support staff.
-last_update: 2026-11-10
+last_update: 2026-11-30
 topics:
   - RDM training
   - FAIR training                  # Terms4FAIRskills T4FS_0000259
@@ -23,6 +23,7 @@ skills:                            # ESCO v1.2.1
   - identify training needs        # http://data.europa.eu/esco/skill/4dafe480-f2ae-46b5-bd5e-8d4e538f50c7
   - develop training programmes    # http://data.europa.eu/esco/skill/517f678e-001b-4985-acb4-9edc3500d74c
   - evaluate training              # http://data.europa.eu/esco/skill/728ad40d-4a79-4b4d-b77b-a48d094d73fa
+  - liaise with colleagues         # http://data.europa.eu/esco/skill/9d5521f9-44d7-4db4-b7ac-0ba7d389f44d
 
 # Tab 3: Takeaways
 takeaways:
@@ -38,8 +39,11 @@ related_pages:
     - g-support-networks
     - g-support-communication
     - g-support-rdm-guidance
+    - g-writing-rdm-strategy
+    - g-legal-elsi
   Case_Study:
     - elixir-uk-fellowship
+    - case-study-slovenian-data-support-network
   Maturity_Indicator:
     - mm-support-training
     - mm-support-training-materials
@@ -49,7 +53,7 @@ related_pages:
 # Resources
 # ---------------------------------------------------------------------------
 resources:
-  - name: ELIXIR Training SPLASH – Training lifecycle
+  - name: "ELIXIR Training SPLASH: Training lifecycle"
     url: https://training-splash.org/lifecycle
     description: Step-by-step guidance on planning, designing, delivering and evaluating training.
     category: external_resource
@@ -73,17 +77,21 @@ resources:
     url: https://elixir-europe-training.github.io/ELIXIR-TrP-FAIR-training-handbook/
     description: How to make your training materials FAIR, with metadata, licences and persistent identifiers.
     category: external_resource
-  - name: RDMkit – Trainer role
+  - name: "RDMkit: Trainer role"
     url: https://rdmkit.elixir-europe.org/trainer
     description: RDMkit page for people who design and deliver RDM training, with links to training resources.
     category: external_resource
-  - name: RDMkit – Researcher role
+  - name: "RDMkit: Researcher role"
     url: https://rdmkit.elixir-europe.org/researcher
     description: What researchers need to know about data management, useful when you tailor content to this group.
     category: external_resource
-  - name: RDMkit – Principal investigator role
+  - name: "RDMkit: Principal investigator role"
     url: https://rdmkit.elixir-europe.org/principal_investigator
     description: What principal investigators need to know about data management, useful when you tailor content to this group.
+    category: external_resource
+  - name: "RDMkit: Data management plan"
+    url: https://rdmkit.elixir-europe.org/data_management_plan
+    description: What a DMP covers and how to write one. Useful as a base for a first workshop on funder requirements.
     category: external_resource
   - name: ELIXIR TeSS
     url: https://tess.elixir-europe.org/
