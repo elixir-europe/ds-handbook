@@ -7,19 +7,19 @@ subitems:
     url: /g-data-protection
   - title: Ethics / ELSI for research data
     url: /g-legal-elsi
-  - title: Communication about RDM
-    url: /g-support-communication
   - title: IT security
     url: /g-security
   - title: Creation of a legal framework
     url: /g-legal-framework
   - title: FAIR computational workflows
     url: /g-fair-computational-workflows
+  - title: RDM communication
+    url: /g-support-communication
   - title: RDM expert networks
     url: /g-support-networks
-  - title: RDM training
-    url: /g-support-rdm-training
   - title: RDM guidance
     url: /g-support-rdm-guidance
+  - title: RDM training
+    url: /g-support-rdm-training
   - title: Writing an RDM strategy
     url: /g-writing-rdm-strategy

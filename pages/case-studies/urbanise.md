@@ -69,6 +69,7 @@ lead_quote: Working as a transdisciplinary data steward with city and research s
 related_pages:
   Guidance:
     - g-support-rdm-guidance
+    - g-support-communication
 #  Case_Study:
 #    - other-case-shortname
 #  Maturity_Indicator:

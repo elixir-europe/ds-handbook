@@ -38,6 +38,7 @@ lead_quote: "Data stewards learn most from each other, so build a community wher
 related_pages:
   Guidance:
     - g-support-networks
+    - g-support-communication
   Case_Study:
     - case-study-finish-data-support-network
     - case-study-ndsn

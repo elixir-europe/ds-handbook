@@ -104,6 +104,11 @@
   uri: http://data.europa.eu/esco/skill/8dcbcabe-09f7-4d11-940d-125af57bbc40
   description: Identify the quantifiable measures that a company or industry uses to gauge or compare performance in terms of meeting their operational and strategic goals, using preset performance indicators.
 
+- key: use-different-communication-channels
+  label: use different communication channels
+  uri: http://data.europa.eu/esco/skill/415abd43-e8e5-4643-b5da-5f11307af57a
+  description: "Make use of various types of communication channels such as verbal, handwritten, digital and telephonic communication with the purpose of constructing and sharing ideas or information."
+
 - key: working-in-teams
   label: working in teams
   uri: http://data.europa.eu/esco/skill/e4da156d-a6c4-4b29-935b-eff9c9553cf1
