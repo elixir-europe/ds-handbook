@@ -61,8 +61,10 @@ related_pages:
     - g-support-networks
     - g-support-communication
     - g-support-rdm-guidance
+    - g-support-rdm-training
   Maturity_Indicator:
     - mm-support-network
+    - mm-support-training
 
 resources:
   - name: "SPOZNAJ Data Expert Support Group"

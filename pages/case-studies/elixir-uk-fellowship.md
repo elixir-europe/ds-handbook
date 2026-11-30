@@ -40,6 +40,7 @@ related_pages:
     - g-support-networks
     - g-support-rdm-guidance
     - g-support-communication
+    - g-support-rdm-training
   Maturity_Indicator:
     - mm-support-training
     - mm-support-network
