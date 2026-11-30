@@ -83,14 +83,14 @@ Share short tips and reminders of your availability in newsletters, and put up p
 ## Offer clear points of contact
 Researchers ask more questions when they know where to send them and trust that they will get an answer.
 
+### Map out who does what
+Find out who handles which topics in your organisation, such as the data protection officer or the library, so you can refer researchers to a named person. For specialist questions, find out which national services exist in your country. Examples are the [ELSI Servicedesk](https://elsi.health-ri.nl/) of Health-RI for health research in the Netherlands and the [ELIXIR Norway helpdesk](https://elixir.no/research-support) for life science research in Norway.
+
 ### Use one functional address
 Create a functional email address, such as rdm-support@…, and use it for all communication, so questions don't get lost when someone is away. The University of Vienna, for example, uses [rdm@univie.ac.at](mailto:rdm@univie.ac.at) for all RDM questions, answered by a team from several departments.
 
 ### Offer fixed times
 Advertise drop-in hours or a regular informal meeting. Fixed times set clear expectations and give researchers a moment to act. The data stewards of the University of Chemistry and Technology in Prague, for example, invited researchers to an open breakfast to get to know the new team.
-
-### Know where to refer questions
-Keep a short list of who handles which topics, such as the data protection officer or the library. For specialist questions, find out which national services exist in your country. Examples are the [ELSI Servicedesk](https://elsi.health-ri.nl/) of Health-RI for health research in the Netherlands and the [ELIXIR Norway helpdesk](https://elixir.no/research-support) for life science research in Norway.
 
 ## Close the feedback loop
 Researchers keep asking and giving feedback when they see that something happens with it.
